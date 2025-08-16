@@ -1,0 +1,20 @@
+{
+    "name": "App Clínica",
+    "short_name": "Clínica",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#01579b",
+    "icons": [
+        {
+            "src": "JSON/icons/icon192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "JSON/icons/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
