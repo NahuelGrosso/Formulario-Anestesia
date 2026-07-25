@@ -4,10 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="CSS/style.css" />
+    <link rel="stylesheet" href="css/style.css" />
     <title>Formulario de Anestesia Veterinaria</title>
     <link rel="shortcut icon" href="img3.jpg">
     <link rel="manifest" href="/JSON/manifest.json">
+    <link rel="stylesheet" href="CSS/footer.css">
 </head>
 
 <body>
@@ -24,33 +25,16 @@
                     <!-- Ciudad -->
                     <div class="form-group">
                         <label for="ciudad">Ciudad</label>
-                        <select name="ciudad" id="ciudad">
-                            <option value="">Seleccione la localidad</option>
-                            <option value="Miramar">Miramar</option>
-                            <option value="Mar del Plata">Mar del Plata</option>
-                            <option value="Mechongue">Mechongue</option>
-                            <option value="Otamendi">Otamendi</option>
-                            <option value="Chapadmalal">Chapadmalal</option>
-                            <option value="Otra">Otra</option>
-                        </select>
-                        <input type="text" id="ciudad-otra" name="ciudad_otra" placeholder="Especifique otra ciudad"
+
+                        <input type="text" id="ciudad-otra" name="ciudad_otra" placeholder="Ej.Tandil"
                             class="form-control oculto" />
                     </div>
 
                     <!-- Veterinaria -->
                     <div class="form-group">
                         <label for="veterinaria">Veterinaria</label>
-                        <select name="veterinaria" id="veterinaria">
-                            <option value="">Seleccione la veterinaria</option>
-                            <option value="Veterinaria del Parque">Veterinaria del Parque</option>
-                            <option value="Veterinaria Castan">Veterinaria Castan</option>
-                            <option value="Veterinaria Cattaneo">Veterinaria Cattaneo</option>
-                            <option value="Veterinaria Miramar">Veterinaria Miramar</option>
-                            <option value="Veterinaria El Ceibo">Veterinaria El Ceibo</option>
-                            <option value="Veterinaria Ocampo">Veterinaria Ocampo</option>
-                            <option value="Otra">Otra</option>
-                        </select>
-                        <input type="text" id="veterinaria-otra" name="veterinaria_otra"
+
+                        <input type="text" id="veterinaria-otra" name="Ej. La Tapera"
                             placeholder="Especifique otra veterinaria" class="form-control oculto" />
                     </div>
 
@@ -312,7 +296,7 @@
                 </fieldset>
             </section>
 
-            <section>
+            <section id="riesgo-anestesico">
                 <fieldset>
                     <legend class="Encabezado">Riesgo anestésico</legend>
                     <ul>
@@ -335,317 +319,327 @@
                 </fieldset>
             </section>
 
+            <div id="zona-cronometro">
 
+                <section class="mostrar-cronometro">
+                    <fieldset>
+                        <legend class="Encabezado">Pre Anestesia</legend>
 
-            <section>
-                <fieldset>
-                    <legend class="Encabezado">Pre Anestesia</legend>
+                        <!-- Vía de administración -->
+                        <div class="datos">
+                            <p>Vía:</p>
+                            <label for="via-pre-im">Intra muscular</label>
+                            <input type="radio" id="via-pre-im" name="via_preanes" value="Intra muscular">
+                            <label for="via-pre-ev">Endovenosa</label>
+                            <input type="radio" id="via-pre-ev" name="via_preanes" value="Endovenosa">
+                        </div>
 
-                    <!-- Vía de administración -->
-                    <div class="datos">
-                        <p>Vía:</p>
-                        <label for="via-pre-im">Intra muscular</label>
-                        <input type="radio" id="via-pre-im" name="via_preanes" value="Intra muscular">
-                        <label for="via-pre-ev">Endovenosa</label>
-                        <input type="radio" id="via-pre-ev" name="via_preanes" value="Endovenosa">
-                    </div>
-
-                    <!-- Drogas predefinidas -->
-                    <div class="datos">
-                        <label for="adrenalina">Adrenalina</label>
-                        <input type="checkbox" id="adrenalina-check">
-                        <input type="number" id="adrenalina-cantidad" maxlength="6">
-                        <label>ml.</label>
-                    </div>
-
-                    <div class="datos">
-                        <label for="atropina">Atropina</label>
-                        <input type="checkbox" id="atropina-check">
-                        <input type="number" id="atropina-cantidad" maxlength="6">
-                        <label>ml.</label>
-                    </div>
-
-                    <div class="datos">
-                        <label for="butorfanol">Butorfanol</label>
-                        <input type="checkbox" id="butorfanol-check">
-                        <input type="number" id="butorfanol-cantidad" maxlength="6">
-                        <label>ml.</label>
-                    </div>
-
-                    <div class="datos">
-                        <label for="dexametasona">Dexametasona</label>
-                        <input type="checkbox" id="dexametasona-check">
-                        <input type="number" id="dexametasona-cantidad" maxlength="6">
-                        <label>ml.</label>
-                    </div>
-
-                    <div class="datos">
-                        <label for="dexmedetomidina">Dexmedetomidina</label>
-                        <input type="checkbox" id="dexmedetomidina-check">
-                        <input type="number" id="dexmedetomidina-cantidad" maxlength="6">
-                        <label>ml.</label>
-                    </div>
-
-                    <div class="datos">
-                        <label for="diazepam">Diazepam</label>
-                        <input type="checkbox" id="diazepam-check">
-                        <input type="number" id="diazepam-cantidad" maxlength="6">
-                        <label>ml.</label>
-                    </div>
-
-                    <div class="datos">
-                        <label for="dipirona">Dipirona</label>
-                        <input type="checkbox" id="dipirona-check">
-                        <input type="number" id="dipirona-cantidad" maxlength="6">
-                        <label>ml.</label>
-                    </div>
-
-                    <div class="datos">
-                        <label for="flumazenil">Flumazenil</label>
-                        <input type="checkbox" id="flumazenil-check">
-                        <input type="number" id="flumazenil-cantidad" maxlength="6">
-                        <label>ml.</label>
-                    </div>
-
-                    <div class="datos">
-                        <label for="isofluorano">Isofluorano</label>
-                        <input type="checkbox" id="isofluorano-check">
-                        <input type="number" id="isofluorano-cantidad" maxlength="6">
-                        <label>ml.</label>
-                    </div>
-
-                    <div class="datos">
-                        <label for="ketamina">Ketamina</label>
-                        <input type="checkbox" id="ketamina-check">
-                        <input type="number" id="ketamina-cantidad" maxlength="6">
-                        <label>ml.</label>
-                    </div>
-
-                    <div class="datos">
-                        <label for="lidocaina">Lidocaína</label>
-                        <input type="checkbox" id="lidocaina-check">
-                        <input type="number" id="lidocaina-cantidad" maxlength="6">
-                        <label>ml.</label>
-                    </div>
-
-                    <div class="datos">
-                        <label for="midazolam">Midazolam</label>
-                        <input type="checkbox" id="midazolam-check">
-                        <input type="number" id="midazolam-cantidad" maxlength="6">
-                        <label>ml.</label>
-                    </div>
-
-                    <div class="datos">
-                        <label for="propofol">Propofol</label>
-                        <input type="checkbox" id="propofol-check">
-                        <input type="number" id="propofol-cantidad" maxlength="6">
-                        <label>ml.</label>
-                    </div>
-
-                    <div class="datos">
-                        <label for="xilacina">Xilacina</label>
-                        <input type="checkbox" id="xilacina-check">
-                        <input type="number" id="xilacina-cantidad" maxlength="6">
-                        <label>ml.</label>
-                    </div>
-
-                    <div class="datos">
-                        <label for="yohinbina">Yohinbina</label>
-                        <input type="checkbox" id="yohinbina-check">
-                        <input type="number" id="yohinbina-cantidad" maxlength="6">
-                        <label>ml.</label>
-                    </div>
-
-                    <!-- Otra droga -->
-                    <div class="datos">
-                        <label for="otra-droga">Otra...</label>
-                        <input type="text" id="otra-nombre" placeholder="Nombre de la droga">
-                        <input type="number" id="otra-cantidad" maxlength="6" placeholder="Cantidad">
-                        <label>ml.</label>
-                    </div>
-
-                </fieldset>
-            </section>
-            <!-- ACA Desarrollar el cronometro-->
-            <div id="cronometro-fijo">
-
-                <section aria-labelledby="cronometro-anestesia">
-                    <h2 id="cronometro-anestesia">Control de tiempo de anestesia</h2>
-
-                    <div id="cronometro-display" style="font-size: 2rem; font-weight: bold;">00:00:00</div>
-
-                    <div class="botones-cronometro">
-                        <button id="iniciar-cronometro" type="button">Iniciar preanestesia</button>
-                        <button id="registrar-fin" type="button">Fin de anestesia</button>
-                        <button id="registrar-despertar" type="button">Animal despierto</button>
-                    </div>
-
-                    <div style="margin-top: 1em;">
-                        <p><strong>Fin de anestesia:</strong> <span id="fin-anestesia">--:--:--</span></p>
-                        <p><strong>Despertar del animal:</strong> <span id="despertar-animal">--:--:--</span></p>
-                    </div>
-                </section>
-            </div>
-            <!-- ACA finaliza el cronometro-->
-
-
-            <section>
-                <fieldset>
-                    <legend class="Encabezado">Inducción</legend>
-                    <div class="datos">
-                        <p>Via de administración:</p>
-                        <div>
-                            <label>
-                                Endovenosa
-                                <input type="radio" name="induccion" value="Endovenosa">
-                            </label>
-                            <label>
-                                Inhalatoria
-                                <input type="radio" name="induccion" value="Inhalatoria">
-                            </label>
+                        <!-- Drogas predefinidas -->
+                        <div class="datos">
+                            <label for="adrenalina">Adrenalina</label>
+                            <input type="checkbox" id="adrenalina-check">
+                            <input type="number" id="adrenalina-cantidad" maxlength="6">
+                            <label>ml.</label>
                         </div>
 
                         <div class="datos">
+                            <label for="atropina">Atropina</label>
+                            <input type="checkbox" id="atropina-check">
+                            <input type="number" id="atropina-cantidad" maxlength="6">
+                            <label>ml.</label>
+                        </div>
 
-                            <!-- Drogas predefinidas -->
-                            <div class="drogai"><label>Adrenalina</label><input type="checkbox"
-                                    class="med-checki"><input type="number" class="med-cantidadi"><label
-                                    class="med-unidadi"></label></div>
-                            <div class="drogai"><label>Atropina</label><input type="checkbox" class="med-checki"><input
-                                    type="number" class="med-cantidadi"><label class="med-unidadi"></label></div>
-                            <div class="drogai"><label>Butorfanol</label><input type="checkbox"
-                                    class="med-checki"><input type="number" class="med-cantidadi"><label
-                                    class="med-unidadi"></label></div>
-                            <div class="drogai"><label>Dexametasona</label><input type="checkbox" class="med-checki">
-                                <input type="number" class="med-cantidadi"><label class="med-unidadi"></label>
+                        <div class="datos">
+                            <label for="butorfanol">Butorfanol</label>
+                            <input type="checkbox" id="butorfanol-check">
+                            <input type="number" id="butorfanol-cantidad" maxlength="6">
+                            <label>ml.</label>
+                        </div>
+
+                        <div class="datos">
+                            <label for="dexametasona">Dexametasona</label>
+                            <input type="checkbox" id="dexametasona-check">
+                            <input type="number" id="dexametasona-cantidad" maxlength="6">
+                            <label>ml.</label>
+                        </div>
+
+                        <div class="datos">
+                            <label for="dexmedetomidina">Dexmedetomidina</label>
+                            <input type="checkbox" id="dexmedetomidina-check">
+                            <input type="number" id="dexmedetomidina-cantidad" maxlength="6">
+                            <label>ml.</label>
+                        </div>
+
+                        <div class="datos">
+                            <label for="diazepam">Diazepam</label>
+                            <input type="checkbox" id="diazepam-check">
+                            <input type="number" id="diazepam-cantidad" maxlength="6">
+                            <label>ml.</label>
+                        </div>
+
+                        <div class="datos">
+                            <label for="dipirona">Dipirona</label>
+                            <input type="checkbox" id="dipirona-check">
+                            <input type="number" id="dipirona-cantidad" maxlength="6">
+                            <label>ml.</label>
+                        </div>
+
+                        <div class="datos">
+                            <label for="flumazenil">Flumazenil</label>
+                            <input type="checkbox" id="flumazenil-check">
+                            <input type="number" id="flumazenil-cantidad" maxlength="6">
+                            <label>ml.</label>
+                        </div>
+
+                        <div class="datos">
+                            <label for="isofluorano">Isofluorano</label>
+                            <input type="checkbox" id="isofluorano-check">
+                            <input type="number" id="isofluorano-cantidad" maxlength="6">
+                            <label>ml.</label>
+                        </div>
+
+                        <div class="datos">
+                            <label for="ketamina">Ketamina</label>
+                            <input type="checkbox" id="ketamina-check">
+                            <input type="number" id="ketamina-cantidad" maxlength="6">
+                            <label>ml.</label>
+                        </div>
+
+                        <div class="datos">
+                            <label for="lidocaina">Lidocaína</label>
+                            <input type="checkbox" id="lidocaina-check">
+                            <input type="number" id="lidocaina-cantidad" maxlength="6">
+                            <label>ml.</label>
+                        </div>
+
+                        <div class="datos">
+                            <label for="midazolam">Midazolam</label>
+                            <input type="checkbox" id="midazolam-check">
+                            <input type="number" id="midazolam-cantidad" maxlength="6">
+                            <label>ml.</label>
+                        </div>
+
+                        <div class="datos">
+                            <label for="propofol">Propofol</label>
+                            <input type="checkbox" id="propofol-check">
+                            <input type="number" id="propofol-cantidad" maxlength="6">
+                            <label>ml.</label>
+                        </div>
+
+                        <div class="datos">
+                            <label for="xilacina">Xilacina</label>
+                            <input type="checkbox" id="xilacina-check">
+                            <input type="number" id="xilacina-cantidad" maxlength="6">
+                            <label>ml.</label>
+                        </div>
+
+                        <div class="datos">
+                            <label for="yohinbina">Yohinbina</label>
+                            <input type="checkbox" id="yohinbina-check">
+                            <input type="number" id="yohinbina-cantidad" maxlength="6">
+                            <label>ml.</label>
+                        </div>
+
+                        <!-- Otra droga -->
+                        <div class="datos">
+                            <label for="otra-droga">Otra...</label>
+                            <input type="text" id="otra-nombre" placeholder="Nombre de la droga">
+                            <input type="number" id="otra-cantidad" maxlength="6" placeholder="Cantidad">
+                            <label>ml.</label>
+                        </div>
+
+                    </fieldset>
+                </section>
+                <!-- ACA Desarrollar el cronometro-->
+                <div id="cronometro-fijo" class="mostrar-cronometro">
+
+                    <section aria-labelledby="cronometro-anestesia">
+                        <h2 id="cronometro-anestesia">Control de tiempo de anestesia</h2>
+
+                        <div id="cronometro-display" style="font-size: 2rem; font-weight: bold;">00:00:00</div>
+
+                        <div class="botones-cronometro">
+                            <button id="iniciar-cronometro" type="button">Iniciar preanestesia</button>
+                            <button id="registrar-fin" type="button">Fin de anestesia</button>
+                            <button id="registrar-despertar" type="button">Animal despierto</button>
+                        </div>
+
+                        <div style="margin-top: 1em;">
+                            <p><strong>Fin de anestesia:</strong> <span id="fin-anestesia">--:--:--</span></p>
+                            <p><strong>Despertar del animal:</strong> <span id="despertar-animal">--:--:--</span></p>
+                        </div>
+                    </section>
+                </div>
+                <!-- ACA finaliza el cronometro-->
+
+
+                <section class="mostrar-cronometro">
+                    <fieldset>
+                        <legend class="Encabezado">Inducción</legend>
+                        <div class="datos">
+                            <p>Via de administración:</p>
+                            <div>
+                                <label>
+                                    Endovenosa
+                                    <input type="radio" name="induccion" value="Endovenosa">
+                                </label>
+                                <label>
+                                    Inhalatoria
+                                    <input type="radio" name="induccion" value="Inhalatoria">
+                                </label>
                             </div>
-                            <div class="drogai"><label>Dexmedetomidina</label><input type="checkbox"
-                                    class="med-checki"><input type="number" class="med-cantidadi"><label
-                                    class="med-unidadi"></label></div>
-                            <div class="drogai"><label>Diazepam</label><input type="checkbox" class="med-checki"><input
-                                    type="number" class="med-cantidadi"><label class="med-unidadi"></label></div>
-                            <div class="drogai"><label>Dipirona</label><input type="checkbox" class="med-checki"><input
-                                    type="number" class="med-cantidadi"><label class="med-unidadi"></label></div>
-                            <div class="drogai"><label>Flumazenil</label><input type="checkbox"
-                                    class="med-checki"><input type="number" class="med-cantidadi"><label
-                                    class="med-unidadi"></label></div>
-                            <div class="drogai"><label>Isofluorano</label><input type="checkbox"
-                                    class="med-checki"><input type="number" class="med-cantidadi"><label
-                                    class="med-unidadi"></label></div>
-                            <div class="drogai"><label>Ketamina</label><input type="checkbox" class="med-checki"><input
-                                    type="number" class="med-cantidadi"><label class="med-unidadi"></label></div>
-                            <div class="drogai"><label>Lidocaína</label><input type="checkbox" class="med-checki"><input
-                                    type="number" class="med-cantidadi"><label class="med-unidadi"></label></div>
-                            <div class="drogai"><label>Midazolam</label><input type="checkbox" class="med-checki"><input
-                                    type="number" class="med-cantidadi"><label class="med-unidadi"></label></div>
-                            <div class="drogai"><label>Propofol</label><input type="checkbox" class="med-checki"><input
-                                    type="number" class="med-cantidadi"><label class="med-unidadi"></label></div>
-                            <div class="drogai"><label>Xilacina</label><input type="checkbox" class="med-checki"><input
-                                    type="number" class="med-cantidadi"><label class="med-unidadi"></label></div>
-                            <div class="drogai"><label>Yohinbina</label><input type="checkbox" class="med-checki"><input
-                                    type="number" class="med-cantidadi"><label class="med-unidadi"></label></div>
 
-                            <!-- Entrada libre -->
-                            <div class="drogai">
+                            <div class="datos">
+
+                                <!-- Drogas predefinidas -->
+                                <div class="drogai"><label>Adrenalina</label><input type="checkbox"
+                                        class="med-checki"><input type="number" class="med-cantidadi"><label
+                                        class="med-unidadi"></label></div>
+                                <div class="drogai"><label>Atropina</label><input type="checkbox"
+                                        class="med-checki"><input type="number" class="med-cantidadi"><label
+                                        class="med-unidadi"></label></div>
+                                <div class="drogai"><label>Butorfanol</label><input type="checkbox"
+                                        class="med-checki"><input type="number" class="med-cantidadi"><label
+                                        class="med-unidadi"></label></div>
+                                <div class="drogai"><label>Dexametasona</label><input type="checkbox"
+                                        class="med-checki">
+                                    <input type="number" class="med-cantidadi"><label class="med-unidadi"></label>
+                                </div>
+                                <div class="drogai"><label>Dexmedetomidina</label><input type="checkbox"
+                                        class="med-checki"><input type="number" class="med-cantidadi"><label
+                                        class="med-unidadi"></label></div>
+                                <div class="drogai"><label>Diazepam</label><input type="checkbox"
+                                        class="med-checki"><input type="number" class="med-cantidadi"><label
+                                        class="med-unidadi"></label></div>
+                                <div class="drogai"><label>Dipirona</label><input type="checkbox"
+                                        class="med-checki"><input type="number" class="med-cantidadi"><label
+                                        class="med-unidadi"></label></div>
+                                <div class="drogai"><label>Flumazenil</label><input type="checkbox"
+                                        class="med-checki"><input type="number" class="med-cantidadi"><label
+                                        class="med-unidadi"></label></div>
+                                <div class="drogai"><label>Isofluorano</label><input type="checkbox"
+                                        class="med-checki"><input type="number" class="med-cantidadi"><label
+                                        class="med-unidadi"></label></div>
+                                <div class="drogai"><label>Ketamina</label><input type="checkbox"
+                                        class="med-checki"><input type="number" class="med-cantidadi"><label
+                                        class="med-unidadi"></label></div>
+                                <div class="drogai"><label>Lidocaína</label><input type="checkbox"
+                                        class="med-checki"><input type="number" class="med-cantidadi"><label
+                                        class="med-unidadi"></label></div>
+                                <div class="drogai"><label>Midazolam</label><input type="checkbox"
+                                        class="med-checki"><input type="number" class="med-cantidadi"><label
+                                        class="med-unidadi"></label></div>
+                                <div class="drogai"><label>Propofol</label><input type="checkbox"
+                                        class="med-checki"><input type="number" class="med-cantidadi"><label
+                                        class="med-unidadi"></label></div>
+                                <div class="drogai"><label>Xilacina</label><input type="checkbox"
+                                        class="med-checki"><input type="number" class="med-cantidadi"><label
+                                        class="med-unidadi"></label></div>
+                                <div class="drogai"><label>Yohinbina</label><input type="checkbox"
+                                        class="med-checki"><input type="number" class="med-cantidadi"><label
+                                        class="med-unidadi"></label></div>
+
+                                <!-- Entrada libre -->
+                                <div class="drogai">
+                                    <label>Otra</label>
+                                    <input type="checkbox" class="med-checki">
+                                    <input type="text" class="med-nombrei" placeholder="Nombre de droga">
+                                    <input type="number" class="med-cantidadi" placeholder="Cantidad">
+                                    <label class="med-unidadi"></label>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div>
+                            <!-- Botón para registrar inducción -->
+                            <button id="registrar-induccion" type="button">Registrar inducción</button>
+
+                            <!-- Donde se muestra el tiempo transcurrido -->
+                            <p id="tiempo-induccion" style="margin-top: 1em; font-weight: bold;"></p>
+                        </div>
+
+                    </fieldset>
+                </section>
+
+
+                <section aria-labelledby="mantenimiento-anestesico" class="mostrar-cronometro">
+                    <fieldset>
+                        <legend>Mantenimiento de anestesia</legend>
+                        <!-- Vía de administración -->
+                        <div class="grupo-dato">
+                            <p>Vía de administración:</p>
+                            <label>
+                                Endovenosa
+                                <input type="radio" name="via_mantenimiento" value="ml" checked>
+                            </label>
+                            <label>
+                                Inhalatoria
+                                <input type="radio" name="via_mantenimiento" value="%">
+                            </label>
+                        </div>
+
+                        <!-- Drogas (orden alfabético) -->
+                        <div class="grupo-dato">
+                            <div class="droga"><label>Adrenalina</label> <input type="checkbox" class="med-check"><input
+                                    type="number" class="med-cantidad"></div>
+                            <div class="droga"><label>Atropina</label> <input type="checkbox" class="med-check"><input
+                                    type="number" class="med-cantidad"></div>
+                            <div class="droga"><label>Butorfanol</label> <input type="checkbox" class="med-check"><input
+                                    type="number" class="med-cantidad"></div>
+                            <div class="droga"><label>Dexametasona</label> <input type="checkbox"
+                                    class="med-check"><input type="number" class="med-cantidad"></div>
+                            <div class="droga"><label>Dexmedetomidina</label> <input type="checkbox"
+                                    class="med-check"><input type="number" class="med-cantidad"></div>
+                            <div class="droga"><label>Diazepam</label> <input type="checkbox" class="med-check"><input
+                                    type="number" class="med-cantidad"></label></div>
+                            <div class="droga"><label>Dipirona</label> <input type="checkbox" class="med-check"><input
+                                    type="number" class="med-cantidad"></div>
+                            <div class="droga"><label>Flumazenil</label> <input type="checkbox" class="med-check"><input
+                                    type="number" class="med-cantidad"></div>
+                            <div class="droga"><label>Isofluorano</label> <input type="checkbox"
+                                    class="med-check"><input type="number" class="med-cantidad"></div>
+                            <div class="droga"><label>Ketamina</label> <input type="checkbox" class="med-check"><input
+                                    type="number" class="med-cantidad"></div>
+                            <div class="droga"><label>Lidocaína</label> <input type="checkbox" class="med-check"><input
+                                    type="number" class="med-cantidad"></div>
+                            <div class="droga"><label>Midazolam</label> <input type="checkbox" class="med-check"><input
+                                    type="number" class="med-cantidad"></div>
+                            <div class="droga"><label>Propofol</label> <input type="checkbox" class="med-check"><input
+                                    type="number" class="med-cantidad"></div>
+                            <div class="droga"><label>Xilacina</label> <input type="checkbox" class="med-check"><input
+                                    type="number" class="med-cantidad"></div>
+                            <div class="droga"><label>Yohinbina</label> <input type="checkbox" class="med-check"><input
+                                    type="number" class="med-cantidad"></div>
+
+                            <!-- Otra -->
+                            <div class="droga">
                                 <label>Otra</label>
-                                <input type="checkbox" class="med-checki">
-                                <input type="text" class="med-nombrei" placeholder="Nombre de droga">
-                                <input type="number" class="med-cantidadi" placeholder="Cantidad">
-                                <label class="med-unidadi"></label>
+                                <input type="checkbox" class="med-check">
+                                <input type="text" class="med-nombre" placeholder="Nombre">
+                                <input type="number" class="med-cantidad" placeholder="Cantidad">
+                                <!-- <label class="med-unidad"></label>-->
                             </div>
-
                         </div>
-                    </div>
 
-                    <div>
-                        <!-- Botón para registrar inducción -->
-                        <button id="registrar-induccion" type="button">Registrar inducción</button>
-
-                        <!-- Donde se muestra el tiempo transcurrido -->
-                        <p id="tiempo-induccion" style="margin-top: 1em; font-weight: bold;"></p>
-                    </div>
-
-                </fieldset>
-            </section>
-
-
-            <section aria-labelledby="mantenimiento-anestesico">
-                <fieldset>
-                    <legend>Mantenimiento de anestesia</legend>
-                    <!-- Vía de administración -->
-                    <div class="grupo-dato">
-                        <p>Vía de administración:</p>
-                        <label>
-                            Endovenosa
-                            <input type="radio" name="via_mantenimiento" value="ml" checked>
-                        </label>
-                        <label>
-                            Inhalatoria
-                            <input type="radio" name="via_mantenimiento" value="%">
-                        </label>
-                    </div>
-
-                    <!-- Drogas (orden alfabético) -->
-                    <div class="grupo-dato">
-                        <div class="droga"><label>Adrenalina</label> <input type="checkbox" class="med-check"><input
-                                type="number" class="med-cantidad"></div>
-                        <div class="droga"><label>Atropina</label> <input type="checkbox" class="med-check"><input
-                                type="number" class="med-cantidad"></div>
-                        <div class="droga"><label>Butorfanol</label> <input type="checkbox" class="med-check"><input
-                                type="number" class="med-cantidad"></div>
-                        <div class="droga"><label>Dexametasona</label> <input type="checkbox" class="med-check"><input
-                                type="number" class="med-cantidad"></div>
-                        <div class="droga"><label>Dexmedetomidina</label> <input type="checkbox"
-                                class="med-check"><input type="number" class="med-cantidad"></div>
-                        <div class="droga"><label>Diazepam</label> <input type="checkbox" class="med-check"><input
-                                type="number" class="med-cantidad"></label></div>
-                        <div class="droga"><label>Dipirona</label> <input type="checkbox" class="med-check"><input
-                                type="number" class="med-cantidad"></div>
-                        <div class="droga"><label>Flumazenil</label> <input type="checkbox" class="med-check"><input
-                                type="number" class="med-cantidad"></div>
-                        <div class="droga"><label>Isofluorano</label> <input type="checkbox" class="med-check"><input
-                                type="number" class="med-cantidad"></div>
-                        <div class="droga"><label>Ketamina</label> <input type="checkbox" class="med-check"><input
-                                type="number" class="med-cantidad"></div>
-                        <div class="droga"><label>Lidocaína</label> <input type="checkbox" class="med-check"><input
-                                type="number" class="med-cantidad"></div>
-                        <div class="droga"><label>Midazolam</label> <input type="checkbox" class="med-check"><input
-                                type="number" class="med-cantidad"></div>
-                        <div class="droga"><label>Propofol</label> <input type="checkbox" class="med-check"><input
-                                type="number" class="med-cantidad"></div>
-                        <div class="droga"><label>Xilacina</label> <input type="checkbox" class="med-check"><input
-                                type="number" class="med-cantidad"></div>
-                        <div class="droga"><label>Yohinbina</label> <input type="checkbox" class="med-check"><input
-                                type="number" class="med-cantidad"></div>
-
-                        <!-- Otra -->
-                        <div class="droga">
-                            <label>Otra</label>
-                            <input type="checkbox" class="med-check">
-                            <input type="text" class="med-nombre" placeholder="Nombre">
-                            <input type="number" class="med-cantidad" placeholder="Cantidad">
-                            <!-- <label class="med-unidad"></label>-->
-                        </div>
-                    </div>
-
-                    <button type="button" id="registrar-mantenimiento">Registrar mantenimiento</button>
-                </fieldset>
-                <table  id="tabla-mantenimiento" border="1" style="margin-top: 1em; width: 100%;">
-                    <thead>
-                        <tr>
-                            <th>Fármaco</th>
-                            <th>Cantidad</th>
-                            <th>Unidad</th>
-                            <th>Vía</th>
-                            <th>Tiempo desde la preanestesia</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <!-- Filas dinámicas -->
-                    </tbody>
-                </table>
-            </section>
-
+                        <button type="button" id="registrar-mantenimiento">Registrar mantenimiento</button>
+                    </fieldset>
+                    <table id="tabla-mantenimiento" border="1" style="margin-top: 1em; width: 100%;">
+                        <thead>
+                            <tr>
+                                <th>Fármaco</th>
+                                <th>Cantidad</th>
+                                <th>Unidad</th>
+                                <th>Vía</th>
+                                <th>Tiempo desde la preanestesia</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Filas dinámicas -->
+                        </tbody>
+                    </table>
+                </section>
+            </div>
             <section>
                 <fieldset>
                     <legend>Observaciones:</legend>
@@ -660,14 +654,66 @@
 
     </main>
 
-    <footer id="footer-anestesista">
-        <h3 style="margin-bottom: 0.5em;">Datos del profesional anestesista</h3>
+    <footer id="footer">
 
-        <p> <span id="anestesista-nombre">Md. Vet. Grosso, Carlos Mariano</span></p>
-        <p><strong>Matrícula:</strong> <span id="anestesista-matricula">MP 13172 </span></p>
-        <p><strong>Telefono:</strong> <span id="anestesista-telefono">2291543603 </span></p>
+        <div class="footer-container">
+
+            <div class="footer-brand">
+
+                <img src="IMG/icons/LogoLaTaperaTransparente.png" alt="La Tapera Dev" class="footer-logo">
+
+
+
+                <p class="footer-description">
+                    Herramientas digitales para el ámbito agropecuario y veterinario.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+                <div class="ico-links">
+                    <img src="IMG/icons/icons8-instagram-32.png" alt="">
+                    <a href="#" target="_blank">
+                        Instagram
+                    </a>
+                </div>
+
+                <div class="ico-links">
+                    <img src="IMG/icons/icons8-email-32.png" alt="">
+                    <a href="mailto:lataperadev@gmail.com">
+                        lataperadev@gmail.com
+                    </a>
+                </div>
+
+                <div class="ico-links">
+                    <img src="IMG/icons/icons8-youtube-32.png" alt="">
+                    <a href="mailto:lataperadev@gmail.com">
+                        YouTube
+                    </a>
+                </div>
+
+                <div class="ico-links">
+                    <img src="IMG/icons/icons8-website-32.png" alt="">
+                    <a href="https://nahuelgrosso.github.io/privacy-policies/" target="_blank">
+                        Política de privacidad
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer-copy">
+
+            <p>
+                © 2026 La Tapera Dev
+            </p>
+
+        </div>
+
     </footer>
     <script src="JS/script.js"></script>
+    <script src="JS/ocultar-reloj.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
 </body>
 

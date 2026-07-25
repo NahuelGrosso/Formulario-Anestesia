@@ -3,9 +3,11 @@
     padding: 0;
     box-sizing: border-box;
 }
-main{
+
+main {
     margin: 5px;
 }
+
 form {
     background-color: rgb(228, 236, 243);
 }
@@ -28,16 +30,19 @@ button {
     margin: 5px;
     padding: 5px;
 }
+
 input,
-label{
+label {
     margin: 2px;
     padding: 1px;
 }
+
 label,
 p,
 .datos {
     margin-left: 5px;
 }
+
 #cronometro-fijo {
     position: fixed;
     top: 40px;
@@ -51,6 +56,14 @@ p,
     z-index: 1000;
     font-family: sans-serif;
     text-align: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .3s ease;
+}
+
+#cronometro-fijo.visible {
+    opacity: 1;
+    pointer-events: auto;
 }
 
 #cronometro-fijo button {
@@ -66,7 +79,7 @@ p,
 }
 
 /* footer */
-footer,
+
 header {
     margin-top: 2em;
     padding: 1em;
